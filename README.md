@@ -17,3 +17,9 @@ _Astroturismo: Una Revisión Bibliométrica_
 _Astrotourism: A Bibliometric Review_
 
 [Slides](https://github.com/jrcarob/Cigestur/blob/main/2025/cigestur25.pdf) (in Spanish)
+
+## 2026 Edition
+
+_El Turismo Cinegético en Sierra Morena Cordobesa: Perfil del Visitante y Oportunidades para el Desarrollo Local_
+
+_Hunting Tourism in the Sierra Morena of Córdoba: Visitor Profile and Opportunities for Local Development_  
